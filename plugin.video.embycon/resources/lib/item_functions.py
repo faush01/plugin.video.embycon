@@ -853,8 +853,6 @@ def add_gui_item(
         if item_details.tags is not None and len(item_details.tags) > 0:
             info_tag_video.setTags(item_details.tags)
 
-        if item_details.id:
-            info_tag_video.setDbId(int(item_details.id))
 
         if item_type in ("movie", "series") and item_details.id:
             info_tag_video.setTrailer(
